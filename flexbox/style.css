@@ -1,0 +1,36 @@
+body{
+    text-align: center;
+}
+div{
+    height: 50px;
+    width: 150px;
+    display: inline-block;
+    border: 2px solid black;
+   
+}
+#container{
+    height:600px;
+    width: 600px;
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     align-items: center;
+     flex-direction: column;
+     align-content: first baseline;
+
+}
+#box1{
+    background-color:red;
+}
+#box2{
+    background-color:chartreuse;
+}
+#box3{
+    background-color: aquamarine;
+}
+#box4{
+    background-color: beige;
+}
+#box5{
+    background-color: brown;
+}

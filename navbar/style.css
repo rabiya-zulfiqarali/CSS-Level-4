@@ -1,0 +1,23 @@
+.navbar{
+    background-color: rgb(243, 229, 32);
+    display: flex;
+    justify-content: space-evenly;
+    height: 50px;
+    
+}
+li{
+    list-style-type: none;
+}
+.inner{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    background-color: burlywood;
+    align-items:center;
+}
+.outer{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+}
